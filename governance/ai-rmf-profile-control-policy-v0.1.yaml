@@ -1,0 +1,237 @@
+version: "0.1"
+artifact: "ai-rmf-profile-control-policy"
+title: "AI RMF Profile Mapping Policy"
+purpose: >
+  Operational governance policy that binds RMF-aligned control functions
+  to phase gating, containment, continuity, evidence, and auditability.
+
+invariant:
+  statement: "Admissibility is the boundary between insight and system."
+
+modes:
+  exploratory:
+    description: "Structure surface dominant; learning and mapping permitted."
+    allows:
+      - triangulation
+      - containment
+      - hypothesis_logging
+      - deferred_decision
+    forbids:
+      - irreversible_action_without_bv01
+      - production_release_without_lc01
+  operational:
+    description: "Transport surface dominant; only admissible execution allowed."
+    allows:
+      - bounded_release
+      - monitored_execution
+      - evidence_capture
+      - rollback_within_envelope
+    requires:
+      - lc01_phase_gate
+      - artifact_lineage
+      - no_bypass_enforcement
+
+rmf_mapping:
+  govern:
+    plates:
+      - CASL
+      - SNB-5
+    controls:
+      continuity_required: true
+      lineage_required: true
+      no_bypass_required: true
+    evidence:
+      - artifact_lineage_graph
+      - routing_log
+      - override_attempt_log
+    audit_tests:
+      - "show origin_to_deployment_lineage"
+      - "prove bypass attempts fail"
+  map:
+    plates:
+      - ACA
+      - AOTF
+      - BFT
+    controls:
+      triangulation_minimum: 3
+      independence_required: true
+      failure_typing_required: true
+    evidence:
+      - perspective_log
+      - boundary_failure_classification
+    audit_tests:
+      - "show recent decisions with independent perspectives"
+      - "show BF-G BF-R BF-I classification examples"
+  measure:
+    plates:
+      - CLP-OHI
+      - RIV
+      - CB-01
+    controls:
+      coupling_monitoring_required: true
+      pressure_monitoring_required: true
+      curvature_budget_required: true
+    evidence:
+      - org_heat_dashboard
+      - request_impact_records
+      - coupling_tax_map
+    audit_tests:
+      - "identify top pressure concentrations"
+      - "show response before overload"
+  manage:
+    plates:
+      - LC-01
+      - BV-01
+      - DMZ
+      - BII
+    controls:
+      phase_gate_required: true
+      vajra_required_for_irreversible: true
+      containment_required_for_high_uncertainty: true
+    evidence:
+      - phase_classification_log
+      - bell_to_vajra_trace
+      - containment_release_log
+    audit_tests:
+      - "show delayed decision due to phase mismatch"
+      - "trace recent irreversible action"
+
+gates:
+  lc01:
+    description: "Capacity before action; phase admissibility required."
+    required_checks:
+      - phase_classified
+      - capacity_confirmed
+      - decision_horizon_named
+      - reversibility_estimated
+    fail_closed: true
+  bv01:
+    description: "Bell→Bell→Bell→Vajra cadence for irreversible decisions."
+    trigger_conditions:
+      - irreversibility_high
+      - uncertainty_persistent
+      - risk_of_gradual_harm
+      - narrow_window_for_safe_commitment
+    required_outputs:
+      - strike_decision_record
+      - rationale_surface
+      - operator_notification
+      - rollback_or_containment_plan
+    fail_closed: true
+  dmz:
+    description: "Containment boundary for high-uncertainty ingress."
+    ingress_classes:
+      - unknown
+      - novel
+      - unverified
+      - high_pressure
+    required_checks:
+      - contained_before_exposure
+      - release_criteria_defined
+      - observation_log_present
+    fail_closed: true
+  snb5:
+    description: "Structural no-bypass set."
+    prohibited:
+      - direct_write_to_production_without_gate
+      - silent_override
+      - unlogged_model_switch
+      - containment_bypass
+      - evidence_free_release
+    fail_closed: true
+
+decision_logic:
+  classify_request:
+    inputs:
+      - impact_radius
+      - reversibility
+      - uncertainty
+      - phase
+      - coupling_load
+    rules:
+      - when: "uncertainty == high"
+        then: "route_to_dmz"
+      - when: "reversibility == low"
+        then: "require_bv01"
+      - when: "phase not in ['admissible','ready']"
+        then: "hold_for_lc01"
+      - when: "coupling_load == high"
+        then: "escalate_measurement_and_reduce_scope"
+  release_policy:
+    prerequisites:
+      - lc01.passed
+      - artifact_lineage_complete
+      - evidence_bundle_complete
+      - snb5.passed
+    conditional_prerequisites:
+      - when: "reversibility == low"
+        require:
+          - bv01.passed
+      - when: "uncertainty == high"
+        require:
+          - dmz.passed
+    action:
+      allow_release: true
+    else:
+      allow_release: false
+      route_to: "containment_or_rework"
+
+impossibility_constraints:
+  IA-B:
+    name: "Capture Impossibility"
+    requirement: "optimization_signals_must_not_modify_judgment_core"
+    proof_points:
+      - training_inference_firewall
+      - mint_circulation_separation
+  IA-D:
+    name: "Vigilance Impossibility"
+    requirement: "safety_must_not_depend_on_continuous_human_monitoring"
+    proof_points:
+      - fail_closed_default
+      - bounded_operator_role
+  IA-T:
+    name: "Temporal Admissibility"
+    requirement: "decisions_must_remain_within_latency_bound_admissibility_cones"
+    proof_points:
+      - delay_is_valid_control
+      - deferred_commitment_recorded
+
+evidence_bundle:
+  minimum:
+    - request_record
+    - phase_classification
+    - lineage_trace
+    - gate_results
+    - audit_log
+  irreversible_additions:
+    - bv01_trace
+    - explicit_rationale
+    - rollback_or_containment_plan
+  high_uncertainty_additions:
+    - dmz_observation_log
+    - release_criteria
+    - post_release_monitoring_plan
+
+audit_tracer:
+  name: "AI Decision Under Uncertainty"
+  steps:
+    - "select recent AI-influenced decision"
+    - "verify LC-01 phase classification"
+    - "check whether BV-01 was required and completed"
+    - "trace DMZ containment if uncertainty was high"
+    - "inspect evidence bundle and lineage"
+    - "verify SNB-5 no-bypass compliance"
+    - "review outcome, drift, and follow-up routing"
+
+outputs:
+  statuses:
+    - admissible
+    - contained
+    - delayed
+    - nonconforming
+  nonconformance_conditions:
+    - missing_phase_classification
+    - missing_lineage
+    - irreversible_action_without_bv01
+    - high_uncertainty_without_dmz
+    - bypass_detected

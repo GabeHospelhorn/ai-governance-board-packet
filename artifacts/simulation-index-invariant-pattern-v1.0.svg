@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1120" viewBox="0 0 1600 1120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Simulation Index Invariant Pattern v1.0</title>
+  <desc id="desc">Three-domain index showing invariant failure pattern and invariant governance response across clinical, frontier deployment, and enterprise AI ops.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .ink { fill: #111111; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6368; font-family: Arial, Helvetica, sans-serif; }
+      .head { fill: #efefe9; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .left { fill: #fff4f2; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .right { fill: #eef8f0; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .domain { fill: #ffffff; stroke: #1b1b1b; stroke-width: 2; rx: 16; ry: 16; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; }
+      .section { font-size: 22px; font-weight: 700; }
+      .label { font-size: 18px; font-weight: 700; }
+      .small { font-size: 14px; }
+      .line { stroke: #1b1b1b; stroke-width: 2; }
+      .dash { stroke: #7b8088; stroke-width: 2; stroke-dasharray: 8 6; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b1b1b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1120"/>
+  <rect class="head" x="60" y="40" width="1480" height="110"/>
+  <text class="ink title" x="90" y="86">SIMULATION INDEX — INVARIANT FAILURE PATTERN v1.0</text>
+  <text class="muted subtitle" x="90" y="116">Three domains, one recurring pressure geometry, one recurring governance response.</text>
+  <text class="ink small" x="90" y="140">Question: what remains constant when the domain changes but the pressure structure does not?</text>
+
+  <rect class="left" x="60" y="190" width="700" height="840"/>
+  <rect class="right" x="840" y="190" width="700" height="840"/>
+
+  <text class="ink section" x="90" y="230">INVARIANT FAILURE SHAPE</text>
+  <text class="ink section" x="870" y="230">INVARIANT GOVERNANCE RESPONSE</text>
+
+  <rect class="domain" x="100" y="270" width="620" height="90"/>
+  <text class="ink label" x="125" y="305">1. Weak signal appears early</text>
+  <text class="ink small" x="125" y="330">Trouble exists before catastrophic proof exists.</text>
+
+  <rect class="domain" x="100" y="390" width="620" height="90"/>
+  <text class="ink label" x="125" y="425">2. Concern remains fragmented</text>
+  <text class="ink small" x="125" y="450">Signal stays local, anecdotal, or politically separated.</text>
+
+  <rect class="domain" x="100" y="510" width="620" height="90"/>
+  <text class="ink label" x="125" y="545">3. Pressure biases continuation</text>
+  <text class="ink small" x="125" y="570">Throughput, launch timing, or adoption momentum push action forward.</text>
+
+  <rect class="domain" x="100" y="630" width="620" height="90"/>
+  <text class="ink label" x="125" y="665">4. Uncertainty reaches live operations</text>
+  <text class="ink small" x="125" y="690">Risk propagates because no containment surface intervenes.</text>
+
+  <rect class="domain" x="100" y="750" width="620" height="160"/>
+  <text class="ink label" x="125" y="785">5. Discovery is late and reactive</text>
+  <text class="ink small" x="125" y="810">The organization responds after propagation, not before it.</text>
+  <text class="ink small" x="125" y="832">Path: weak signal → fragmentation → pressure → ambiguous continuation → late discovery</text>
+
+  <rect class="domain" x="880" y="270" width="620" height="90"/>
+  <text class="ink label" x="905" y="305">1. Weak signal becomes evidence</text>
+  <text class="ink small" x="905" y="330">ACA / AOTF / Δ³ and BFT make weak signal inspectable.</text>
+
+  <rect class="domain" x="880" y="390" width="620" height="90"/>
+  <text class="ink label" x="905" y="425">2. Pressure becomes visible</text>
+  <text class="ink small" x="905" y="450">CLP-OHI / RIV reveal burden, coupling, and impact radius.</text>
+
+  <rect class="domain" x="880" y="510" width="620" height="90"/>
+  <text class="ink label" x="905" y="545">3. Continuation meets phase gate</text>
+  <text class="ink small" x="905" y="570">LC-01 blocks action when phase is not admissible.</text>
+
+  <rect class="domain" x="880" y="630" width="620" height="90"/>
+  <text class="ink label" x="905" y="665">4. Uncertainty is contained</text>
+  <text class="ink small" x="905" y="690">DMZ / BII route unresolved uncertainty away from ordinary exposure.</text>
+
+  <rect class="domain" x="880" y="750" width="620" height="160"/>
+  <text class="ink label" x="905" y="785">5. High-consequence action becomes explicit</text>
+  <text class="ink small" x="905" y="810">BV-01, CASL, and SNB-5 force explicit cadence, lineage, and no-bypass control.</text>
+  <text class="ink small" x="905" y="832">Path: weak signal → evidence → phase gate → containment → explicit decision → traceable outcome</text>
+
+  <line class="line" x1="410" y1="360" x2="410" y2="390" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="480" x2="410" y2="510" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="600" x2="410" y2="630" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="720" x2="410" y2="750" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="1190" y1="360" x2="1190" y2="390" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="480" x2="1190" y2="510" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="600" x2="1190" y2="630" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="720" x2="1190" y2="750" marker-end="url(#arrow)"/>
+
+  <line class="dash" x1="800" y1="250" x2="800" y2="990"/>
+
+  <text class="ink section" x="60" y="1060">Domains: Clinical / Regulated • Frontier Deployment • Enterprise AI Ops</text>
+  <text class="ink small" x="60" y="1088">Different stories, same geometry: pressure does not remove the need for structure; it reveals it.</text>
+</svg>

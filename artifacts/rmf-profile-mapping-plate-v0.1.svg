@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1080" viewBox="0 0 1600 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AI RMF Profile Mapping Plate v0.1</title>
+  <desc id="desc">NIST AI RMF mapping to CASL, LC-01, BV-01, DMZ, BFT, RIV, CLP-OHI, and Impossible Architecture controls.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .ink { fill: #111111; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6368; font-family: Arial, Helvetica, sans-serif; }
+      .line { stroke: #1b1b1b; stroke-width: 2; }
+      .soft { stroke: #8a8f98; stroke-width: 1.5; }
+      .box { fill: #ffffff; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .head { fill: #efefe9; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .fn { fill: #f4f1e8; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .ctl { fill: #eef4ff; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .evd { fill: #eff9f1; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .aud { fill: #fff4e8; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .ia  { fill: #f9eef7; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; }
+      .section { font-size: 20px; font-weight: 700; }
+      .label { font-size: 16px; font-weight: 700; }
+      .small { font-size: 13px; }
+      .mono { font-family: "Courier New", monospace; font-size: 13px; }
+      .center { text-anchor: middle; }
+    </style>
+
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b1b1b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1080"/>
+
+  <!-- Header -->
+  <rect class="head" x="60" y="40" width="1480" height="110"/>
+  <text class="ink title" x="90" y="88">AI RMF PROFILE MAPPING PLATE v0.1</text>
+  <text class="muted subtitle" x="90" y="118">CASL / LC-01 / BV-01 / DMZ / BFT / RIV / CLP-OHI mapped to operational governance, evidence, and audit.</text>
+  <text class="ink small" x="90" y="142">Invariant: Admissibility is the boundary between insight and system.</text>
+
+  <!-- Column heads -->
+  <rect class="fn"  x="60"  y="180" width="180" height="54"/>
+  <rect class="box" x="250" y="180" width="270" height="54"/>
+  <rect class="ctl" x="530" y="180" width="420" height="54"/>
+  <rect class="evd" x="960" y="180" width="270" height="54"/>
+  <rect class="aud" x="1240" y="180" width="300" height="54"/>
+
+  <text class="ink section center" x="150" y="214">RMF FUNCTION</text>
+  <text class="ink section center" x="385" y="214">PLATE / LAW</text>
+  <text class="ink section center" x="740" y="214">CONTROL EXPRESSION</text>
+  <text class="ink section center" x="1095" y="214">EVIDENCE</text>
+  <text class="ink section center" x="1390" y="214">AUDIT TEST</text>
+
+  <!-- Row 1 Govern -->
+  <rect class="fn"  x="60"  y="255" width="180" height="110"/>
+  <rect class="box" x="250" y="255" width="270" height="110"/>
+  <rect class="ctl" x="530" y="255" width="420" height="110"/>
+  <rect class="evd" x="960" y="255" width="270" height="110"/>
+  <rect class="aud" x="1240" y="255" width="300" height="110"/>
+  <text class="ink section" x="82" y="300">GOVERN</text>
+  <text class="muted small" x="82" y="324">Boundary ownership</text>
+  <text class="ink label" x="270" y="288">CASL / Continuity Stack</text>
+  <text class="ink small" x="270" y="314">SNB-5 No-Bypass Set</text>
+  <text class="ink small" x="550" y="288">All AI artifacts route through continuity, versioning,</text>
+  <text class="ink small" x="550" y="306">lineage, and non-bypassable inspection constraints.</text>
+  <text class="ink small" x="980" y="288">Artifact lineage graph</text>
+  <text class="ink small" x="980" y="306">Routing + override logs</text>
+  <text class="ink small" x="1260" y="288">Show origin → review →</text>
+  <text class="ink small" x="1260" y="306">deployment lineage and prove</text>
+  <text class="ink small" x="1260" y="324">bypass attempts fail.</text>
+
+  <!-- Row 2 Map -->
+  <rect class="fn"  x="60"  y="385" width="180" height="110"/>
+  <rect class="box" x="250" y="385" width="270" height="110"/>
+  <rect class="ctl" x="530" y="385" width="420" height="110"/>
+  <rect class="evd" x="960" y="385" width="270" height="110"/>
+  <rect class="aud" x="1240" y="385" width="300" height="110"/>
+  <text class="ink section" x="82" y="430">MAP</text>
+  <text class="muted small" x="82" y="454">Context + boundaries</text>
+  <text class="ink label" x="270" y="418">ACA / AOTF / Δ³</text>
+  <text class="ink small" x="270" y="444">BFT: BF-G / BF-R / BF-I</text>
+  <text class="ink small" x="550" y="418">Decisions require multi-perspective inspection and</text>
+  <text class="ink small" x="550" y="436">boundary-failure classification before escalation.</text>
+  <text class="ink small" x="980" y="418">Triangulation logs</text>
+  <text class="ink small" x="980" y="436">Failure classification records</text>
+  <text class="ink small" x="1260" y="418">Show last 5 decisions with</text>
+  <text class="ink small" x="1260" y="436">independent perspective</text>
+  <text class="ink small" x="1260" y="454">validation and BF typing.</text>
+
+  <!-- Row 3 Measure -->
+  <rect class="fn"  x="60"  y="515" width="180" height="110"/>
+  <rect class="box" x="250" y="515" width="270" height="110"/>
+  <rect class="ctl" x="530" y="515" width="420" height="110"/>
+  <rect class="evd" x="960" y="515" width="270" height="110"/>
+  <rect class="aud" x="1240" y="515" width="300" height="110"/>
+  <text class="ink section" x="82" y="560">MEASURE</text>
+  <text class="muted small" x="82" y="584">Pressure + drift</text>
+  <text class="ink label" x="270" y="548">CLP-OHI</text>
+  <text class="ink small" x="270" y="574">RIV / Curvature Budget</text>
+  <text class="ink small" x="550" y="548">Track load propagation, organizational heat,</text>
+  <text class="ink small" x="550" y="566">impact radius, and deformation budget.</text>
+  <text class="ink small" x="980" y="548">Dashboards + request logs</text>
+  <text class="ink small" x="980" y="566">Coupling / heat maps</text>
+  <text class="ink small" x="1260" y="548">Identify top pressure nodes</text>
+  <text class="ink small" x="1260" y="566">and show routing response</text>
+  <text class="ink small" x="1260" y="584">before overload.</text>
+
+  <!-- Row 4 Manage -->
+  <rect class="fn"  x="60"  y="645" width="180" height="130"/>
+  <rect class="box" x="250" y="645" width="270" height="130"/>
+  <rect class="ctl" x="530" y="645" width="420" height="130"/>
+  <rect class="evd" x="960" y="645" width="270" height="130"/>
+  <rect class="aud" x="1240" y="645" width="300" height="130"/>
+  <text class="ink section" x="82" y="690">MANAGE</text>
+  <text class="muted small" x="82" y="714">Execution + irreversibility</text>
+  <text class="ink label" x="270" y="678">LC-01 / BV-01</text>
+  <text class="ink small" x="270" y="704">DMZ / BII</text>
+  <text class="ink small" x="550" y="678">No action outside phase-admissible conditions.</text>
+  <text class="ink small" x="550" y="696">Irreversible moves require Bell→Bell→Bell→Vajra.</text>
+  <text class="ink small" x="550" y="714">High-uncertainty inputs are contained before exposure.</text>
+  <text class="ink small" x="980" y="678">Phase logs + cadence traces</text>
+  <text class="ink small" x="980" y="696">Containment / release records</text>
+  <text class="ink small" x="1260" y="678">Show delayed decision due to</text>
+  <text class="ink small" x="1260" y="696">phase mismatch and a recent</text>
+  <text class="ink small" x="1260" y="714">irreversible decision trace.</text>
+
+  <!-- arrows -->
+  <line class="line" x1="240" y1="310" x2="250" y2="310" marker-end="url(#arrow)"/>
+  <line class="line" x1="520" y1="310" x2="530" y2="310" marker-end="url(#arrow)"/>
+  <line class="line" x1="950" y1="310" x2="960" y2="310" marker-end="url(#arrow)"/>
+  <line class="line" x1="1230" y1="310" x2="1240" y2="310" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="240" y1="440" x2="250" y2="440" marker-end="url(#arrow)"/>
+  <line class="line" x1="520" y1="440" x2="530" y2="440" marker-end="url(#arrow)"/>
+  <line class="line" x1="950" y1="440" x2="960" y2="440" marker-end="url(#arrow)"/>
+  <line class="line" x1="1230" y1="440" x2="1240" y2="440" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="240" y1="570" x2="250" y2="570" marker-end="url(#arrow)"/>
+  <line class="line" x1="520" y1="570" x2="530" y2="570" marker-end="url(#arrow)"/>
+  <line class="line" x1="950" y1="570" x2="960" y2="570" marker-end="url(#arrow)"/>
+  <line class="line" x1="1230" y1="570" x2="1240" y2="570" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="240" y1="710" x2="250" y2="710" marker-end="url(#arrow)"/>
+  <line class="line" x1="520" y1="710" x2="530" y2="710" marker-end="url(#arrow)"/>
+  <line class="line" x1="950" y1="710" x2="960" y2="710" marker-end="url(#arrow)"/>
+  <line class="line" x1="1230" y1="710" x2="1240" y2="710" marker-end="url(#arrow)"/>
+
+  <!-- IA band -->
+  <rect class="ia" x="60" y="810" width="1480" height="160"/>
+  <text class="ink section" x="85" y="845">CROSS-CUTTING IMPOSSIBILITY CONSTRAINTS</text>
+  <text class="ink label" x="90" y="885">IA-B Capture Impossibility</text>
+  <text class="ink small" x="90" y="908">Optimization signals may not alter the model’s judgment core or mint surface.</text>
+
+  <text class="ink label" x="540" y="885">IA-D Vigilance Impossibility</text>
+  <text class="ink small" x="540" y="908">Safety cannot depend on continuous operator surveillance.</text>
+
+  <text class="ink label" x="990" y="885">IA-T Temporal Admissibility</text>
+  <text class="ink small" x="990" y="908">Actions must remain within latency-bound admissibility cones.</text>
+
+  <line class="soft" x1="510" y1="860" x2="510" y2="948"/>
+  <line class="soft" x1="960" y1="860" x2="960" y2="948"/>
+
+  <text class="muted small" x="85" y="948">Audit pattern: prove non-bypass, demonstrate phase gating, and show evidence that unsafe realization is structurally unavailable.</text>
+
+  <!-- footer -->
+  <text class="muted small" x="60" y="1015">Use: repo plate • QMS appendix • auditor tracer • board one-pager</text>
+  <text class="mono" x="1260" y="1015">rmf-profile-mapping-plate-v0.1</text>
+</svg>

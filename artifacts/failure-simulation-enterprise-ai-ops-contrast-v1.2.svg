@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1140" viewBox="0 0 1600 1140" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Failure Simulation Enterprise Ops Contrast v1.2</title>
+  <desc id="desc">Side-by-side contrast showing typical enterprise AI rollout under silent degradation versus constrained governance rollout.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .ink { fill: #111111; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6368; font-family: Arial, Helvetica, sans-serif; }
+      .box { fill: #ffffff; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .head { fill: #efefe9; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .left { fill: #fff4f2; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .right { fill: #eef8f0; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .small { font-size: 14px; }
+      .label { font-size: 18px; font-weight: 700; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; }
+      .section { font-size: 22px; font-weight: 700; }
+      .line { stroke: #1b1b1b; stroke-width: 2; }
+      .dash { stroke: #7b8088; stroke-width: 2; stroke-dasharray: 8 6; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b1b1b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1140"/>
+  <rect class="head" x="60" y="40" width="1480" height="110"/>
+  <text class="ink title" x="90" y="86">FAILURE SIMULATION — ENTERPRISE AI OPS v1.2</text>
+  <text class="muted subtitle" x="90" y="116">Same scenario: enterprise copilot rollout where quiet quality degradation accumulates under adoption pressure.</text>
+  <text class="ink small" x="90" y="140">Question: what happens when productivity rises while hidden correction burden and judgment drift also rise?</text>
+
+  <rect class="left" x="60" y="190" width="700" height="830"/>
+  <rect class="right" x="840" y="190" width="700" height="830"/>
+
+  <text class="ink section" x="90" y="230">TYPICAL ENTERPRISE ROLLOUT</text>
+  <text class="ink section" x="870" y="230">CONSTRAINED GOVERNANCE SYSTEM</text>
+
+  <rect class="box" x="100" y="270" width="620" height="88"/>
+  <text class="ink label" x="125" y="304">1. Adoption looks strong</text>
+  <text class="ink small" x="125" y="329">Usage and satisfaction rise. Leadership sees momentum.</text>
+
+  <rect class="box" x="100" y="385" width="620" height="88"/>
+  <text class="ink label" x="125" y="419">2. Quiet degradation begins</text>
+  <text class="ink small" x="125" y="444">Local correction increases, but cleanup stays invisible.</text>
+
+  <rect class="box" x="100" y="500" width="620" height="88"/>
+  <text class="ink label" x="125" y="534">3. Coupling spreads</text>
+  <text class="ink small" x="125" y="559">Weak outputs begin shaping downstream documents and decisions.</text>
+
+  <rect class="box" x="100" y="615" width="620" height="88"/>
+  <text class="ink label" x="125" y="649">4. Expansion locks in</text>
+  <text class="ink small" x="125" y="674">The system becomes too embedded to question easily.</text>
+
+  <rect class="box" x="100" y="730" width="620" height="175"/>
+  <text class="ink label" x="125" y="764">5. Outcome: invisible organizational drag</text>
+  <text class="ink small" x="125" y="789">Rework, exception handling, and judgment drift accumulate quietly.</text>
+  <text class="ink small" x="125" y="811">Path: adoption → quiet degradation → coupling spread → embedded dependence</text>
+  <text class="ink small" x="125" y="833">Property: rollout measures activity more clearly than deformation.</text>
+
+  <rect class="box" x="880" y="270" width="620" height="88"/>
+  <text class="ink label" x="905" y="304">1. Adoption is not treated as readiness</text>
+  <text class="ink small" x="905" y="329">Usage is paired with quality, rework, and impact inspection.</text>
+
+  <rect class="box" x="880" y="385" width="620" height="88"/>
+  <text class="ink label" x="905" y="419">2. Local correction becomes evidence</text>
+  <text class="ink small" x="905" y="444">Repeated cleanup work is logged and triangulated.</text>
+
+  <rect class="box" x="880" y="500" width="620" height="88"/>
+  <text class="ink label" x="905" y="534">3. Coupling is made visible</text>
+  <text class="ink small" x="905" y="559">RIV and CLP-OHI show impact radius and hidden burden.</text>
+
+  <rect class="box" x="880" y="615" width="620" height="88"/>
+  <text class="ink label" x="905" y="649">4. Expansion meets phase gating</text>
+  <text class="ink small" x="905" y="674">LC-01 and DMZ/BII prevent unresolved workflow spread.</text>
+
+  <rect class="box" x="880" y="730" width="620" height="175"/>
+  <text class="ink label" x="905" y="764">5. Outcome: bounded rollout posture</text>
+  <text class="ink small" x="905" y="789">BV-01 forces explicit decisions around deeper embedding.</text>
+  <text class="ink small" x="905" y="811">Path: adoption + quality signal → evidence → gating → containment → explicit expansion decision</text>
+  <text class="ink small" x="905" y="833">Property: governance constrains how silent degradation may spread.</text>
+
+  <line class="line" x1="410" y1="358" x2="410" y2="385" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="473" x2="410" y2="500" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="588" x2="410" y2="615" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="703" x2="410" y2="730" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="1190" y1="358" x2="1190" y2="385" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="473" x2="1190" y2="500" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="588" x2="1190" y2="615" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="703" x2="1190" y2="730" marker-end="url(#arrow)"/>
+
+  <line class="dash" x1="800" y1="250" x2="800" y2="1000"/>
+
+  <text class="ink label" x="60" y="1070">Core contrast:</text>
+  <text class="ink small" x="205" y="1070">Typical enterprise rollouts normalize hidden correction burden as success. Constrained rollouts convert silent degradation into evidence, containment, or explicit decision.</text>
+</svg>

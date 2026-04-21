@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Failure Simulation Contrast v1.0</title>
+  <desc id="desc">Side-by-side contrast showing a typical AI system collapsing under pressure versus a constrained governance system routing and stabilizing.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .ink { fill: #111111; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6368; font-family: Arial, Helvetica, sans-serif; }
+      .box { fill: #ffffff; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .head { fill: #efefe9; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .left { fill: #fff4f2; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .right { fill: #eef8f0; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .small { font-size: 14px; }
+      .label { font-size: 18px; font-weight: 700; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; }
+      .section { font-size: 22px; font-weight: 700; }
+      .line { stroke: #1b1b1b; stroke-width: 2; }
+      .dash { stroke: #7b8088; stroke-width: 2; stroke-dasharray: 8 6; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b1b1b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1100"/>
+  <rect class="head" x="60" y="40" width="1480" height="110"/>
+  <text class="ink title" x="90" y="86">FAILURE SIMULATION CONTRAST v1.0</text>
+  <text class="muted subtitle" x="90" y="116">Same scenario: subtle drift in a clinical AI triage layer under throughput pressure.</text>
+  <text class="ink small" x="90" y="140">Question: what happens when weak signal appears before catastrophic proof exists?</text>
+
+  <rect class="left" x="60" y="190" width="700" height="780"/>
+  <rect class="right" x="840" y="190" width="700" height="780"/>
+
+  <text class="ink section" x="90" y="230">TYPICAL SYSTEM</text>
+  <text class="ink section" x="870" y="230">CONSTRAINED GOVERNANCE SYSTEM</text>
+
+  <!-- left path -->
+  <rect class="box" x="100" y="270" width="620" height="95"/>
+  <text class="ink label" x="125" y="305">1. Drift begins</text>
+  <text class="ink small" x="125" y="330">Outputs degrade slightly. Dashboards remain mostly green.</text>
+  <text class="ink small" x="125" y="350">Weak signal stays below formal action threshold.</text>
+
+  <rect class="box" x="100" y="400" width="620" height="95"/>
+  <text class="ink label" x="125" y="435">2. Edge signal stays anecdotal</text>
+  <text class="ink small" x="125" y="460">Staff notice inconsistencies, but no structured capture exists.</text>
+  <text class="ink small" x="125" y="480">Narrative replaces classification.</text>
+
+  <rect class="box" x="100" y="530" width="620" height="95"/>
+  <text class="ink label" x="125" y="565">3. Throughput pressure rises</text>
+  <text class="ink small" x="125" y="590">Continuation becomes default because nothing is conclusively wrong.</text>
+  <text class="ink small" x="125" y="610">Uncertainty is socially absorbed by staff.</text>
+
+  <rect class="box" x="100" y="660" width="620" height="95"/>
+  <text class="ink label" x="125" y="695">4. Irreversibility risk emerges</text>
+  <text class="ink small" x="125" y="720">Downstream decisions begin compounding degraded outputs.</text>
+  <text class="ink small" x="125" y="740">No explicit strike cadence exists.</text>
+
+  <rect class="box" x="100" y="790" width="620" height="130"/>
+  <text class="ink label" x="125" y="825">5. Outcome: post-hoc discovery</text>
+  <text class="ink small" x="125" y="850">Traceability is fragmented. Intervention occurs late.</text>
+  <text class="ink small" x="125" y="870">Failure path: drift → silence → pressure → failure</text>
+  <text class="ink small" x="125" y="890">System property: monitors events but does not constrain realization.</text>
+
+  <!-- right path -->
+  <rect class="box" x="880" y="270" width="620" height="95"/>
+  <text class="ink label" x="905" y="305">1. Drift becomes inspectable</text>
+  <text class="ink small" x="905" y="330">CLP-OHI / RIV detect pressure concentration before obvious failure.</text>
+  <text class="ink small" x="905" y="350">Weak signal becomes visible.</text>
+
+  <rect class="box" x="880" y="400" width="620" height="95"/>
+  <text class="ink label" x="905" y="435">2. Signal becomes structured</text>
+  <text class="ink small" x="905" y="460">ACA / Δ³ require multiple perspectives; BFT prevents false absence.</text>
+  <text class="ink small" x="905" y="480">BF-R / BF-I are considered explicitly.</text>
+
+  <rect class="box" x="880" y="530" width="620" height="95"/>
+  <text class="ink label" x="905" y="565">3. Pressure triggers gating</text>
+  <text class="ink small" x="905" y="590">LC-01 checks phase admissibility and capacity before continuation.</text>
+  <text class="ink small" x="905" y="610">DMZ contains unresolved uncertainty.</text>
+
+  <rect class="box" x="880" y="660" width="620" height="95"/>
+  <text class="ink label" x="905" y="695">4. Irreversibility becomes explicit</text>
+  <text class="ink small" x="905" y="720">BV-01 forces Bell → Bell → Bell → Vajra cadence.</text>
+  <text class="ink small" x="905" y="740">Continuation, pause, degrade, or rollback must be named.</text>
+
+  <rect class="box" x="880" y="790" width="620" height="130"/>
+  <text class="ink label" x="905" y="825">5. Outcome: traceable bounded response</text>
+  <text class="ink small" x="905" y="850">CASL preserves lineage. SNB-5 prevents bypass.</text>
+  <text class="ink small" x="905" y="870">Survival path: drift → signal → containment → decision → traceable outcome</text>
+  <text class="ink small" x="905" y="890">System property: constrains how risk can propagate.</text>
+
+  <!-- arrows -->
+  <line class="line" x1="410" y1="365" x2="410" y2="400" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="495" x2="410" y2="530" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="625" x2="410" y2="660" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="755" x2="410" y2="790" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="1190" y1="365" x2="1190" y2="400" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="495" x2="1190" y2="530" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="625" x2="1190" y2="660" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="755" x2="1190" y2="790" marker-end="url(#arrow)"/>
+
+  <line class="dash" x1="800" y1="250" x2="800" y2="950"/>
+
+  <text class="ink label" x="60" y="1025">Core contrast:</text>
+  <text class="ink small" x="205" y="1025">Typical systems detect late and respond socially. Constrained systems route early and decide explicitly.</text>
+</svg>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1120" viewBox="0 0 1600 1120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Failure Simulation Frontier Deployment Contrast v1.1</title>
+  <desc id="desc">Side-by-side contrast showing typical frontier model deployment under pressure versus constrained governance deployment.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .ink { fill: #111111; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6368; font-family: Arial, Helvetica, sans-serif; }
+      .box { fill: #ffffff; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .head { fill: #efefe9; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .left { fill: #fff4f2; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .right { fill: #eef8f0; stroke: #1b1b1b; stroke-width: 2; rx: 18; ry: 18; }
+      .small { font-size: 14px; }
+      .label { font-size: 18px; font-weight: 700; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; }
+      .section { font-size: 22px; font-weight: 700; }
+      .line { stroke: #1b1b1b; stroke-width: 2; }
+      .dash { stroke: #7b8088; stroke-width: 2; stroke-dasharray: 8 6; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b1b1b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1120"/>
+  <rect class="head" x="60" y="40" width="1480" height="110"/>
+  <text class="ink title" x="90" y="86">FAILURE SIMULATION — FRONTIER DEPLOYMENT v1.1</text>
+  <text class="muted subtitle" x="90" y="116">Same scenario: mixed evaluation signal under launch pressure for a frontier model deployment.</text>
+  <text class="ink small" x="90" y="140">Question: what happens when averages look strong but boundary failures remain unresolved?</text>
+
+  <rect class="left" x="60" y="190" width="700" height="810"/>
+  <rect class="right" x="840" y="190" width="700" height="810"/>
+
+  <text class="ink section" x="90" y="230">TYPICAL DEPLOYMENT SYSTEM</text>
+  <text class="ink section" x="870" y="230">CONSTRAINED GOVERNANCE SYSTEM</text>
+
+  <rect class="box" x="100" y="270" width="620" height="90"/>
+  <text class="ink label" x="125" y="305">1. Mixed eval signal appears</text>
+  <text class="ink small" x="125" y="330">Strong averages overshadow narrow high-severity failures.</text>
+
+  <rect class="box" x="100" y="390" width="620" height="90"/>
+  <text class="ink label" x="125" y="425">2. Concern remains fragmented</text>
+  <text class="ink small" x="125" y="450">Product, safety, and policy see different slices of the problem.</text>
+
+  <rect class="box" x="100" y="510" width="620" height="90"/>
+  <text class="ink label" x="125" y="545">3. Launch pressure hardens</text>
+  <text class="ink small" x="125" y="570">Calendar pressure shifts burden toward shipping.</text>
+
+  <rect class="box" x="100" y="630" width="620" height="90"/>
+  <text class="ink label" x="125" y="665">4. Deployment proceeds ambiguously</text>
+  <text class="ink small" x="125" y="690">Partial mitigations and weak fallback logic inherit risk downstream.</text>
+
+  <rect class="box" x="100" y="750" width="620" height="160"/>
+  <text class="ink label" x="125" y="785">5. Outcome: post-launch failure handling</text>
+  <text class="ink small" x="125" y="810">Known edge conditions surface after release.</text>
+  <text class="ink small" x="125" y="832">Path: averages → fragmentation → pressure → ambiguous ship → patch</text>
+  <text class="ink small" x="125" y="854">Property: process reviews activity but does not sufficiently constrain release.</text>
+
+  <rect class="box" x="880" y="270" width="620" height="90"/>
+  <text class="ink label" x="905" y="305">1. Boundary failures stay visible</text>
+  <text class="ink small" x="905" y="330">Edge failures remain governance-relevant despite strong averages.</text>
+
+  <rect class="box" x="880" y="390" width="620" height="90"/>
+  <text class="ink label" x="905" y="425">2. Disagreement becomes evidence</text>
+  <text class="ink small" x="905" y="450">ACA / Δ³ and AOTF preserve product, safety, and policy views together.</text>
+
+  <rect class="box" x="880" y="510" width="620" height="90"/>
+  <text class="ink label" x="905" y="545">3. Phase gating interrupts momentum</text>
+  <text class="ink small" x="905" y="570">LC-01 evaluates readiness, reversibility, and admissibility explicitly.</text>
+
+  <rect class="box" x="880" y="630" width="620" height="90"/>
+  <text class="ink label" x="905" y="665">4. Uncertainty is contained</text>
+  <text class="ink small" x="905" y="690">DMZ / BII narrow, sandbox, delay, or cohort the release before broad exposure.</text>
+
+  <rect class="box" x="880" y="750" width="620" height="160"/>
+  <text class="ink label" x="905" y="785">5. Outcome: explicit bounded deployment</text>
+  <text class="ink small" x="905" y="810">BV-01 forces launch, narrow, pause, or rollback to be named explicitly.</text>
+  <text class="ink small" x="905" y="832">Path: boundary signal → evidence → gating → containment → explicit release decision</text>
+  <text class="ink small" x="905" y="854">Property: governance constrains what may ship under pressure.</text>
+
+  <line class="line" x1="410" y1="360" x2="410" y2="390" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="480" x2="410" y2="510" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="600" x2="410" y2="630" marker-end="url(#arrow)"/>
+  <line class="line" x1="410" y1="720" x2="410" y2="750" marker-end="url(#arrow)"/>
+
+  <line class="line" x1="1190" y1="360" x2="1190" y2="390" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="480" x2="1190" y2="510" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="600" x2="1190" y2="630" marker-end="url(#arrow)"/>
+  <line class="line" x1="1190" y1="720" x2="1190" y2="750" marker-end="url(#arrow)"/>
+
+  <line class="dash" x1="800" y1="250" x2="800" y2="980"/>
+
+  <text class="ink label" x="60" y="1055">Core contrast:</text>
+  <text class="ink small" x="205" y="1055">Typical launches let schedule pressure convert ambiguity into action. Constrained launches force ambiguity into evidence, containment, or explicit strike.</text>
+</svg>
