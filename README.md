@@ -1,5 +1,6 @@
 # AI Systems Fail the Same Way—Across Domains
 
+A control architecture for AI systems that must survive audit, scale, and pressure.
 Clinical systems. Frontier models. Enterprise copilots.
 Different surfaces, same failure geometry.
 
